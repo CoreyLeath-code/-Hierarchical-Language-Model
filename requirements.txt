@@ -16,5 +16,5 @@ python-dotenv>=1.0.1
 uvicorn>=0.30.0
 pydantic>=2.7.0
 pydantic-settings>=2.16.4
-streamlit>=1.34.0
+streamlit>=1.68.0
 scikit-learn>=1.4.0
